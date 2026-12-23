@@ -59,4 +59,4 @@ C++17 · Qt Widgets · File handling
 
 ## Author
 
-Your Name - Bahria University
+Fatima student of Bahria University
