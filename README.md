@@ -47,10 +47,10 @@ Students who find an item on campus can report it, and owners can search for the
 Edit these lines at the top of `mainwindow.cpp`:
 
 ```cpp
-static const QString DEVELOPER  = "Your Name";
-static const QString ENROLLMENT = "01-xxxxxx-xxx";
+static const QString DEVELOPER  = "Fatima";
+static const QString ENROLLMENT = "01-134241-068";
 static const QString COURSE     = "Computer Programming (CP) - Lab Project";
-static const QString INSTRUCTOR = "Instructor Name";
+static const QString INSTRUCTOR = "Bibi Amna";
 ```
 
 ## Tech
